@@ -209,7 +209,7 @@ for (i in 1:nrow(contrasts_)){
   index = match(rownames(result) , rownames(SE))
   result$SE = SE[index]
   if(is.null(result)){
-    result = as.data.frame(matrix(data = NA , nrow = 1 , ncol = 6))
+    result = as.data.frame(matrix(data = NA , nrow = 1 , ncol = 7))
   }
   
   colnames(result) = c("logFC" , "AveExpr", "t"   ,  "PValue" ,"adjPvalue.BH" , "B","SE")
